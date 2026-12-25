@@ -1,0 +1,217 @@
+{
+  "pony_id": "rainbow_dash",
+  "target_height": 32.0,
+  "scale": 0.584272,
+  "leg_joints": {
+    "fl": [
+      3.918,
+      1.5989,
+      11.3071
+    ],
+    "fr": [
+      3.9425,
+      -1.7704,
+      11.4978
+    ],
+    "bl": [
+      -2.7192,
+      1.9402,
+      13.2049
+    ],
+    "br": [
+      -2.6787,
+      -1.9287,
+      13.2047
+    ]
+  },
+  "wing_joints": {
+    "open_l": [
+      1.6075,
+      2.1178,
+      16.6523
+    ],
+    "open_r": [
+      1.6314,
+      -2.1375,
+      16.6523
+    ]
+  },
+  "legs": {
+    "fl": {
+      "file": "fl.obj",
+      "tris": 3261,
+      "verts": 300,
+      "texture": "tex_body.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    "fr": {
+      "file": "fr.obj",
+      "tris": 600,
+      "verts": 254,
+      "texture": "tex_body.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    "bl": {
+      "file": "bl.obj",
+      "tris": 776,
+      "verts": 275,
+      "texture": "tex_body.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    "br": {
+      "file": "br.obj",
+      "tris": 872,
+      "verts": 250,
+      "texture": "tex_body.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    }
+  },
+  "wing_states": {
+    "closed": [
+      {
+        "name": "wings_closed",
+        "file": "wings_closed.obj",
+        "tris": 4720,
+        "verts": 2364,
+        "texture": "tex_wings.png",
+        "color": [
+          231,
+          231,
+          231
+        ],
+        "alpha": false
+      }
+    ],
+    "open_l": [
+      {
+        "name": "wing_open_l",
+        "file": "wing_open_l.obj",
+        "tris": 2360,
+        "verts": 1182,
+        "texture": "tex_wings.png",
+        "color": [
+          231,
+          231,
+          231
+        ],
+        "alpha": false
+      }
+    ],
+    "open_r": [
+      {
+        "name": "wing_open_r",
+        "file": "wing_open_r.obj",
+        "tris": 2360,
+        "verts": 1182,
+        "texture": "tex_wings.png",
+        "color": [
+          231,
+          231,
+          231
+        ],
+        "alpha": false
+      }
+    ]
+  },
+  "body_parts": [
+    {
+      "name": "eyes",
+      "file": "eyes.obj",
+      "tris": 352,
+      "verts": 180,
+      "texture": "tex_pupil.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "eyelashes",
+      "file": "eyelashes.obj",
+      "tris": 96,
+      "verts": 60,
+      "texture": null,
+      "color": [
+        15,
+        15,
+        15
+      ],
+      "alpha": false
+    },
+    {
+      "name": "body",
+      "file": "body.obj",
+      "tris": 2761,
+      "verts": 1044,
+      "texture": "tex_body.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "hairback",
+      "file": "hairback.obj",
+      "tris": 1840,
+      "verts": 922,
+      "texture": "tex_hairback.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "hairfront",
+      "file": "hairfront.obj",
+      "tris": 1392,
+      "verts": 698,
+      "texture": "tex_hairfront.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "tail",
+      "file": "tail.obj",
+      "tris": 2752,
+      "verts": 1378,
+      "texture": "tex_tail.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    }
+  ],
+  "pivot_x": -2.6989
+}

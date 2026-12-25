@@ -1,0 +1,93 @@
+{
+  "pony_id": "applejack",
+  "target_height": 32.0,
+  "scale": 0.120057,
+  "leg_joints": {
+    "fl": [
+      3.5319,
+      1.4287,
+      9.693
+    ],
+    "fr": [
+      3.5393,
+      -1.4298,
+      9.7236
+    ],
+    "bl": [
+      -2.435,
+      1.8406,
+      12.0546
+    ],
+    "br": [
+      -2.4447,
+      -1.8434,
+      12.045
+    ]
+  },
+  "legs": {
+    "fl": {
+      "file": "fl.obj",
+      "tris": 337,
+      "verts": 138,
+      "texture": "tex_applejack.png",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "alpha": false
+    },
+    "fr": {
+      "file": "fr.obj",
+      "tris": 309,
+      "verts": 134,
+      "texture": "tex_applejack.png",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "alpha": false
+    },
+    "bl": {
+      "file": "bl.obj",
+      "tris": 649,
+      "verts": 170,
+      "texture": "tex_applejack.png",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "alpha": false
+    },
+    "br": {
+      "file": "br.obj",
+      "tris": 455,
+      "verts": 172,
+      "texture": "tex_applejack.png",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "alpha": false
+    }
+  },
+  "body_parts": [
+    {
+      "name": "body",
+      "file": "body.obj",
+      "tris": 6569,
+      "verts": 3359,
+      "texture": "tex_applejack.png",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "alpha": false
+    }
+  ],
+  "pivot_x": -2.4398
+}
