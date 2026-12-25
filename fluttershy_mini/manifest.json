@@ -1,0 +1,169 @@
+{
+  "pony_id": "fluttershy",
+  "target_height": 32.0,
+  "scale": 0.593922,
+  "height_exclude_hair": false,
+  "wings": {
+    "mesh_from": "rainbow_dash",
+    "texture": "atlas.png",
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  "leg_joints": {
+    "fl": [
+      3.9827,
+      1.6253,
+      11.4939
+    ],
+    "fr": [
+      4.0076,
+      -1.7997,
+      11.6877
+    ],
+    "bl": [
+      -2.7641,
+      1.9722,
+      13.423
+    ],
+    "br": [
+      -2.723,
+      -1.9606,
+      13.4228
+    ]
+  },
+  "legs": {
+    "fl": {
+      "file": "fl.obj",
+      "tris": 611,
+      "verts": 300,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    "fr": {
+      "file": "fr.obj",
+      "tris": 530,
+      "verts": 254,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    "bl": {
+      "file": "bl.obj",
+      "tris": 568,
+      "verts": 275,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    "br": {
+      "file": "br.obj",
+      "tris": 516,
+      "verts": 250,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    }
+  },
+  "body_parts": [
+    {
+      "name": "eyes",
+      "file": "eyes.obj",
+      "tris": 352,
+      "verts": 180,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "eyelashes",
+      "file": "eyelashes.obj",
+      "tris": 1488,
+      "verts": 768,
+      "texture": null,
+      "color": [
+        15,
+        15,
+        15
+      ],
+      "alpha": false
+    },
+    {
+      "name": "body",
+      "file": "body.obj",
+      "tris": 2043,
+      "verts": 1044,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "hairback",
+      "file": "hairback.obj",
+      "tris": 3456,
+      "verts": 1730,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "hairfront",
+      "file": "hairfront.obj",
+      "tris": 2944,
+      "verts": 1474,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    },
+    {
+      "name": "tail",
+      "file": "tail.obj",
+      "tris": 2944,
+      "verts": 1474,
+      "texture": "atlas.png",
+      "color": [
+        231,
+        231,
+        231
+      ],
+      "alpha": false
+    }
+  ],
+  "pivot_x": -2.7435
+}
